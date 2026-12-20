@@ -1,0 +1,6 @@
+# third-party reference images and personal photos stay local
+posters/
+# build intermediates, earlier drafts and unused assets stay local
+build/
+archive/
+spec/
