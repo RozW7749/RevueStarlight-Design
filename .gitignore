@@ -4,3 +4,4 @@ posters/
 build/
 archive/
 spec/
+node_modules/

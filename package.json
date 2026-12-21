@@ -1,0 +1,7 @@
+{
+  "name": "revue-starlight-visual-spec",
+  "private": true,
+  "description": "Fan-made, non-commercial visual spec. build.js has no dependencies; export.js needs pdf-lib and sharp.",
+  "scripts": { "build": "node src/build.js", "export": "node src/export.js" },
+  "dependencies": { "pdf-lib": "^1.17.1", "sharp": "^0.34.0" }
+}
